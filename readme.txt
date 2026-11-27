@@ -5,7 +5,7 @@
 
 Dupla .......: Lara Strutz Carvalho      - matrícula 2023039325
                Rian Rero Lopes Jericó Vieira - matrícula 2023039473
-Vídeo .......: [LINK DO VÍDEO]
+Vídeo .......: https://www.youtube.com/watch?v=k0hDXl1JR1E
 Processo ....: Tanque de armazenamento com bomba de transferência
                (Tanque01 + Bomba01)
 
